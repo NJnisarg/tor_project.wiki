@@ -1,7 +1,6 @@
 Internet Protocol(IP)
 
-Introduction
-
+**Introduction**
 An Internet Protocol address (IP address) is a numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication. This is the most commonly 
 used protocol to communicate over networks and transfer data. An IP address serves two main functions: host or network interface identification and location addressing.
 
@@ -9,13 +8,13 @@ The Open Systems Interconnection model (OSI model) is a conceptual model that ch
 underlying internal structure and technology.Internet Protocol (IP) sits directly on top of layer 2, as one of the protocols in the network layer and is responsible for getting datagrams to their 
 destination.The IP layer does not provide any type of flow-control or sequencing capabilities—that's left to the upper layers. We'll be using "datagram" to refer to an entire IP message, and "packet" to identify an individual IP packet.
 
-Types of IP addresses
+**Types of IP addresses**
 So far,there are two types of IP addresses.
 1. Internet protocol version 4(IPV4)
 2. Internet protocol version 6(IPV6).
 
 
-IPV4
+> IPV4
 	IPV4 is described in IETF publication RFC 791 (September 1981), replacing an earlier definition (RFC 760, January 1980).
 IPV4 is an unique 32 bit binary number assigned to device connected to internet,which may change over time.
  All the communication in the network belonging to that device happens with that particular 
