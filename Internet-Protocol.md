@@ -69,12 +69,11 @@ This protocol uses the below link and physical layer to send and receive data in
 A packet has much information like Total length of the data,source data, Destination address,data,Time to live, Header Checksum, Fragment offset and many more.
 **The components of a IPV4 packet**
 
-1.Version:
+1.Version
 
 	Since this is a IPV4 packet, 4 is stored in the version.
 
-2.Internet Header Length (IHL):
-
+2.Internet Header Length (IHL)
 The second field (4 bits) is the Internet Header Length (IHL), which is the number of 32-bit words in the header. Since an IPv4 header may contain a variable number of options, this field specifies the size of the header (this also coincides with the offset to the data). The minimum value for this field is 5 (RFC 791), which is a length of 5×32 = 160 bits = 20 bytes. Being a 4-bit value, the maximum length is 15 words (15×32 bits) or 480 bits = 60 bytes.
 
 3.Total Length:
