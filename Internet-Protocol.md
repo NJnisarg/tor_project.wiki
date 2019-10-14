@@ -81,7 +81,6 @@ The second field (4 bits) is the Internet Header Length (IHL), which is the numb
 	Length of entire IP Packet (including IP header and IP Payload). 
 
 4.Identification:
-
 	If IP packet is fragmented during the transmission, all the fragments contain same identification number. to identify original IP packet they belong to.
 
 5.Don't Fragment:
