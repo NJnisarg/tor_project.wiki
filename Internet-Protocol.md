@@ -1,6 +1,7 @@
 Internet Protocol(IP)
 
 **Introduction**
+
 An Internet Protocol address (IP address) is a numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication. This is the most commonly 
 used protocol to communicate over networks and transfer data. An IP address serves two main functions: host or network interface identification and location addressing.
 
@@ -9,6 +10,7 @@ underlying internal structure and technology.Internet Protocol (IP) sits directl
 destination.The IP layer does not provide any type of flow-control or sequencing capabilities—that's left to the upper layers. We'll be using "datagram" to refer to an entire IP message, and "packet" to identify an individual IP packet.
 
 **Types of IP addresses**
+
 So far,there are two types of IP addresses.
 1. Internet protocol version 4(IPV4)
 2. Internet protocol version 6(IPV6).
@@ -55,7 +57,8 @@ The purpose of Class D is said to be Multi casting.
 5.Class E
 The ip addresses starting with 1111 belongs to class E.These are reserved ip addresses and the use of them is not known.
 
-Problem with above classification.
+**Problem with above classification**
+
 	If we take a network of Class C, We can configure 254 hosts, which is the least possible hosts that can be configured.
 what if a person configures not more than 50 hosts and at time. the remaining 204 hosts that can be configured aren't. So to avoid this, A new method is used to classify them.
 	The first x bits of 32 bit number are chosen as the network id and the remaining 32-x bits are used as the host id.
@@ -64,7 +67,8 @@ This decreases the above problem to an extent.
 
 This protocol uses the below link and physical layer to send and receive data in the form of packets.
 A packet has much information like Total length of the data,source data, Destination address,data,Time to live, Header Checksum, Fragment offset and many more.
-The components of a IPV4 packet
+**The components of a IPV4 packet**
+
 1.Version
 	Since this is a IPV4 packet, 4 is stored in the version 
 2.Internet Header Length (IHL)
