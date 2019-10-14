@@ -69,36 +69,29 @@ This protocol uses the below link and physical layer to send and receive data in
 A packet has much information like Total length of the data,source data, Destination address,data,Time to live, Header Checksum, Fragment offset and many more.
 **The components of a IPV4 packet**
 
-1.Version
-
+1.Version:
 	Since this is a IPV4 packet, 4 is stored in the version.
 
-2.Internet Header Length (IHL)
+2.Internet Header Length (IHL):
 The second field (4 bits) is the Internet Header Length (IHL), which is the number of 32-bit words in the header. Since an IPv4 header may contain a variable number of options, this field specifies the size of the header (this also coincides with the offset to the data). The minimum value for this field is 5 (RFC 791), which is a length of 5×32 = 160 bits = 20 bytes. Being a 4-bit value, the maximum length is 15 words (15×32 bits) or 480 bits = 60 bytes.
 
 3.Total Length:
-
 	Length of entire IP Packet (including IP header and IP Payload). 
 
 4.Identification:
 	If IP packet is fragmented during the transmission, all the fragments contain same identification number. to identify original IP packet they belong to.
 
 5.Don't Fragment:
-
-	This is a single bit number with 0 or 1. which tells the router or the switch to not to split the packet when it's 1. This is used to know the Maximum size of a packet that can be send along the path(MTU Discovery).
+   This is a single bit number with 0 or 1. which tells the router or the switch to not to split the packet when it's 1. This is used to know the Maximum size of a packet that can be send along the path(MTU Discovery).
 
 6.More Fragments:
-
 	This is a single bit number with 0 or 1. If the value is 1, then it implies there are even more packets that are to be assembled to get the final message.
 
 7.Source Address:
-
 	This is the ip address of the source i.e, The ip address where we got the packet from.
 
 8.Destination Address:
-
 	This is the ip address of the server or host where the message is to be delivered.
 
 9.Data:
-
 	The Data in this field is the message.
